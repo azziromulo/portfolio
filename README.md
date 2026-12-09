@@ -2,7 +2,7 @@
 
 Personal portfolio site: Power BI, DAX, Python and applied statistics. It showcases seven analytics projects, each with code on GitHub and, for most, a live demo.
 
-- Static site (single `index.html` + screenshots in `assets/`), no build step
+- Static site: `index.html` (portfolio), `cv.html` (printable CV), screenshots and short screen recordings in `assets/`; no build step
 - Deployed on Vercel
 
 ## Projects featured
