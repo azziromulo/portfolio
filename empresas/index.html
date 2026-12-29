@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romulo Azzi | Consultoria em Dados e BI para empresas</title>
+<meta name="description" content="Integração de sistemas, relatórios automáticos e painéis interativos para empresas. Experimente uma meta de vendas em formato de corrida.">
+<meta property="og:title" content="Dados que sua equipe entende e usa | Romulo Azzi">
+<meta property="og:description" content="Veja como transformar planilhas, CRM e metas comerciais em painéis interativos para sua empresa.">
+<meta property="og:image" content="https://romulo-azzi-portfolio.vercel.app/empresas/capa.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0a1013">
+<link rel="icon" href="/assets/romulo.webp">
+<link rel="canonical" href="https://romulo-azzi-portfolio.vercel.app/empresas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/empresas/estilo.css">
+<script src="/empresas/painel.js" defer></script>
+</head>
+<body id="inicio">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></symbol>
+<symbol id="trophy" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v5m-5 1h10"/></symbol>
+<symbol id="mark" viewBox="0 0 36 32"><path fill="currentColor" stroke="none" d="M0 30 4 18h8L8 30zm11 0 7-21h8l-7 21zm11 0 9-28h5l-8 28z"/></symbol>
+</defs></svg>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><svg><use href="#mark"/></svg>Romulo Azzi</a>
+<nav id="links" aria-label="Navegação principal">
+<a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre mim</a><a href="/pt-br">Portfólio <svg><use href="#arrow"/></svg></a>
+</nav>
+<a class="btn outline" href="#contato">Falar comigo <svg><use href="#arrow"/></svg></a>
+<button class="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="intro">
+<div class="label">Consultoria em dados e BI</div>
+<h1>Dados que sua<br>equipe <em>entende<br>e usa.</em></h1>
+<p>Reúno dados de planilhas, CRM e sistemas de gestão em painéis interativos. Sua equipe acompanha as metas e sabe quais clientes procurar hoje.</p>
+<div class="actions"><a class="btn" href="#contato">Quero uma proposta <svg><use href="#arrow"/></svg></a><a class="text" href="#solucoes">Ver soluções <svg><use href="#down"/></svg></a></div>
+</div>
+<div class="demo" id="demo" role="region" aria-label="Simulador de vendas">
+<div class="demo-head"><h2><svg><use href="#trophy"/></svg>Corrida até a meta</h2><small>Dados fictícios</small></div>
+<div class="board">
+<div class="score"><b id="pct">60%</b><span id="status">Faltam 4 vendas</span></div>
+<svg viewBox="0 0 620 326" id="map" aria-hidden="true">
+<defs>
+<pattern id="chess" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><path d="M0 0h6v6H0zM6 6h6v6H6z" fill="#10181b"/></pattern>
+<linearGradient id="trail"><stop stop-color="#45e1cc"/><stop offset="1" stop-color="#c4ff56"/></linearGradient>
+<linearGradient id="paint" x2="0" y2="1"><stop stop-color="#6caa0d"/><stop offset=".28" stop-color="#e6ff86"/><stop offset=".72" stop-color="#b6fa26"/><stop offset="1" stop-color="#71ad11"/></linearGradient>
+<linearGradient id="lights"><stop stop-color="#fcffc9" stop-opacity=".68"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+<path id="road" d="M42 259 C121 259 180 276 180 212 C180 152 65 188 65 114 C65 45 183 32 244 111 L331 224 C384 295 487 264 487 199 C487 139 402 165 402 100 C402 47 486 57 562 57"/>
+<g id="pine"><path fill="#040c12" opacity=".62" d="M-4 1 10 11 16 10 6 0Z"/><path d="M-8 0 0-19 8 0 0 4Z" fill="#194842"/><path d="M0-19 8 0 0 4Z" fill="#0a292b"/><path d="M-6-7 0-23 6-7 0-4Z" fill="#296159"/><path d="M0-23 6-7 0-4Z" fill="#113939"/></g>
+</defs>
+<g id="terrain"></g>
+<g fill="none">
+<use href="#road" stroke="#071215" stroke-width="57" transform="translate(0 5)"/>
+<use href="#road" stroke="#506165" stroke-width="52"/>
+<use href="#road" stroke="#17282f" stroke-width="50"/>
+<use href="#road" stroke="#85979a" stroke-width="47" stroke-dasharray="9 9"/>
+<use href="#road" stroke="#0a151c" stroke-width="41"/>
+<use href="#road" stroke="#32434a" stroke-width="36"/>
+<use href="#road" stroke="#879293" stroke-width="1.5" stroke-dasharray="8 9"/>
+<use href="#road" class="travel" stroke="#89ff81" stroke-width="40" opacity=".52" filter="url(#blur)"/>
+<use href="#road" class="travel" stroke="url(#trail)" stroke-width="37"/>
+<use href="#road" class="travel" stroke="#122b2f" stroke-width="31"/>
+<use href="#road" class="travel" stroke="url(#trail)" stroke-width="6"/>
+</g>
+<rect x="35" y="237" width="14" height="44" fill="url(#chess)"/>
+<rect x="549" y="33" width="15" height="48" fill="url(#chess)"/>
+<g transform="translate(562 56)"><ellipse rx="15" ry="6" fill="#070e10" opacity=".7"/><path stroke="white" stroke-width="3" d="M0 0v-48"/><path fill="url(#chess)" d="M0-48c15-6 24 6 41 0v28c-16 6-26-6-41 0Z"/></g>
+<g fill="#c9d8d9" font-family="DM Sans,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5"><text x="20" y="307">INÍCIO</text><text x="541" y="104">META</text></g>
+<g id="marks"></g>
+<g id="car">
+<path fill="url(#lights)" d="M20-11 85-25 85 3 20-6ZM20 11 85 25 85-3 20 6Z"/>
+<rect x="-28" y="-16" width="57" height="35" rx="10" fill="#05090c" opacity=".7"/>
+<path d="M-25-12Q-19-17-8-13H9Q25-16 27-6V6Q25 16 9 13H-8Q-19 17-25 12Z" fill="url(#paint)" stroke="#172720" stroke-width="1.5"/>
+<path d="M-18-9-9-11H8L15-8V8L8 11H-9L-18 9Z" fill="#0d242b"/>
+<path fill="#47656b" d="M9-9 14-7V7l-5 2 2-9Z"/>
+<rect x="-10" y="-8" width="14" height="16" rx="3" fill="url(#paint)"/>
+<path stroke="#efffb5" stroke-width="2" d="M22-10 25-5M22 10 25 5"/>
+<path stroke="#ff5747" stroke-width="3" d="M-25-11v7m0 8v7"/>
+<rect x="-24" y="-16" width="4" height="32" fill="#121b1e" stroke="#86b748" rx="1"/>
+<path stroke="#ceff45" stroke-width="3" d="M6-12v-5m0 29v5"/>
+</g>
+</svg>
+<div id="win" hidden>Meta atingida!</div>
+</div>
+<div class="controls">
+<div class="person"><span id="avatar">M</span><div><select id="seller" aria-label="Escolher consultor"><option>Marina</option><option>Lucas</option><option>Paula</option></select><div id="amount">6 de 10 vendas</div></div></div>
+<div class="buttons"><button id="restart" title="Reiniciar simulação" aria-label="Reiniciar simulação"><svg><use href="#reset"/></svg></button><button class="btn" id="plus"><b>+</b> Simular venda</button></div>
+</div>
+<div class="hint" aria-live="polite" id="hint">Simule uma venda para mover o carro na pista.</div>
+</div>
+</section>
+<section class="wrap section" id="solucoes">
+<div class="label">Soluções para empresas</div>
+<h2>O que muda na rotina da sua equipe?</h2>
+<div class="solutions">
+<div class="choices">
+<button aria-pressed="true" aria-controls="sample1"><b>01</b><span>Dados em um só lugar<small>Conecto o CRM, o sistema de pedidos e as planilhas. Identifico duplicidades e sinalizo vendas sem responsável.</small></span></button>
+<button aria-pressed="false" aria-controls="sample2"><b>02</b><span>Relatórios automáticos<small>Cada vendedor recebe um resumo diário com o resultado do mês, a distância até a meta e os próximos contatos.</small></span></button>
+<button aria-pressed="false" aria-controls="sample3"><b>03</b><span>Painéis interativos<small>Crio placares e gráficos no Power BI ou na web. A gestão compara equipes, filtra períodos e identifica quem precisa de apoio.</small></span></button>
+</div>
+<div class="examples">
+<div id="sample1">
+<div class="kicker">Conferência de pedidos</div><h3>Quais vendas entram na meta?</h3>
+<table><thead><tr><th>Pedido</th><th>Origem</th><th>Situação</th></tr></thead>
+<tbody><tr><td>#1042</td><td>CRM</td><td>Confirmado</td></tr><tr><td>#1042</td><td>Planilha</td><td class="alert">Duplicado</td></tr><tr><td>#1043</td><td>ERP</td><td>Confirmado</td></tr><tr><td>#1044</td><td>ERP</td><td class="alert">Sem vendedor</td></tr></tbody></table>
+<p>Dos quatro registros, dois contam para a meta. O pedido #1044 aguarda a identificação do vendedor.</p>
+</div>
+<div id="sample2" hidden>
+<div class="kicker">Resumo diário · 08h00</div><h3>Bom dia, Marina!</h3>
+<p>Até ontem, você fechou 16 das 30 vendas previstas para outubro.</p>
+<div class="meter"><span style="width:53.33%"></span></div>
+<strong>R$ 142.300 em vendas</strong>
+<p>Faltam 14 vendas para a meta. Hoje, retome a proposta da Loja Horizonte e confirme se a Casa Sol precisa repor o estoque.</p>
+</div>
+<div id="sample3" hidden>
+<div class="kicker">Visão do gestor · 15 de outubro</div><h3>Quem precisa de apoio?</h3>
+<div id="bars"></div>
+<p>Com uma meta de 30 vendas em 31 dias, o ritmo esperado até hoje é de 14,5 vendas. Vale revisar as propostas de Paula e Renato.</p>
+</div>
+<small>Exemplo com dados fictícios</small>
+</div>
+</div>
+</section>
+<section class="wrap section" id="projetos">
+<div class="label">Projetos interativos</div><h2>Explore os painéis</h2>
+<div class="projects">
+<a href="https://azziromulo.github.io/olist-analytics/?lang=pt" target="_blank" rel="noopener">
+<img src="/assets/olist-analytics.webp" alt="Prévia do painel Olist Analytics" loading="lazy">
+<div class="kicker">E-commerce · Dados públicos da Olist</div><h3>Quanto um atraso pesa na avaliação do cliente?</h3>
+<p>Analisei cerca de 100 mil pedidos para medir como a chance de receber uma nota baixa muda a cada dia de atraso.</p><span class="text">Explorar análise <svg><use href="#arrow"/></svg></span></a>
+<a href="https://azziromulo.github.io/sales-trading-floor/" target="_blank" rel="noopener">
+<img src="/assets/sales-trading-floor.webp" alt="Prévia do painel Pregão de vendas" loading="lazy">
+<div class="kicker">Vendas · Dados fictícios</div><h3>As vendas cresceram. A região está na meta?</h3>
+<p>Transformei os resultados de cada região em um pregão. Compare a evolução da receita na semana com a meta acumulada do ano.</p><span class="text">Abrir painel em inglês <svg><use href="#arrow"/></svg></span></a>
+</div></section>
+<section class="wrap section about" id="sobre">
+<div><div class="label">Quem conduz o projeto</div>
+<div class="bio"><img src="/assets/romulo.webp" width="88" height="88" alt="Romulo Azzi"><div><h2>Romulo Azzi</h2><p>Especialista em Dados e BI</p></div></div>
+<a href="/pt-br" class="text">Conhecer meu portfólio <svg><use href="#arrow"/></svg></a></div>
+<div><p>Na MSC Cruises, automatizei os relatórios de uma equipe de <strong>21 consultores de vendas</strong>. Na Otis e na Schneider Electric, trabalhei com dados de marketing e desempenho de campanhas.</p>
+<p>Na sua empresa, começo pela pergunta que a equipe precisa responder. Valido os números com quem usa o relatório, configuro a atualização dos dados e ensino o time a explorar o painel.</p></div>
+</section>
+<section id="contato"><div class="wrap section contact">
+<div><div class="label">Vamos conversar</div><h2>Qual relatório toma mais tempo da sua equipe?</h2>
+<p>Conte como vocês trabalham hoje. Assim, posso avaliar as fontes de dados, definir a primeira entrega e preparar uma proposta.</p></div>
+<div class="offer"><label for="need">O que sua empresa precisa?</label>
+<select id="need"><option>Integrar planilhas e sistemas</option><option>Automatizar relatórios</option><option selected>Criar um painel interativo</option><option>Entender por onde começar</option></select>
+<a class="btn" id="mail" href="mailto:azziromulo95@gmail.com">Pedir proposta por e-mail <svg><use href="#arrow"/></svg></a>
+<small>Você pode editar a mensagem antes de enviar.</small></div>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#inicio"><svg><use href="#mark"/></svg>Romulo Azzi</a><a href="mailto:azziromulo95@gmail.com">azziromulo95@gmail.com</a><a href="https://www.linkedin.com/in/romulo-azzi/" class="text">LinkedIn <svg><use href="#arrow"/></svg></a></footer>
+</body></html>
