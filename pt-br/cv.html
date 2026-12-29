@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="en" href="https://romulo-azzi-portfolio.vercel.app/cv.html">
+<link rel="alternate" hreflang="pt-BR" href="https://romulo-azzi-portfolio.vercel.app/pt-br/cv.html">
+<link rel="icon" href="/assets/romulo.webp" type="image/webp">
+<title>Romulo Azzi · Currículo</title>
+<meta name="description" content="Currículo de Romulo Azzi, especialista em Dados e BI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04060c;--paper:#0d1320;--ink:#e8eef7;--ink2:#93a1b5;--line:rgba(120,160,255,.16);--cyan:#22e1ff;--violet:#8b5cf6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--cyan)}
+.bar{max-width:900px;margin:0 auto;padding:18px max(4vw,16px);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.bar a.back{color:var(--ink2);text-decoration:none;font-size:14px}
+.bar button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:linear-gradient(100deg,var(--cyan),var(--violet));color:#04060c;cursor:pointer}
+.page{max-width:900px;margin:0 auto 48px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(24px,5vw,52px)}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,5vw,40px)}
+.title{color:var(--cyan);font-weight:600;margin:4px 0 10px}
+.contacts{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:6px 16px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);margin:28px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.summary{margin:16px 0 0;color:#c9d3e1}
+.item{margin-bottom:14px}
+.item-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.item h3{font-size:16px}
+.when{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--ink2);white-space:nowrap}
+.org{color:var(--ink2);font-weight:500}
+ul{margin:6px 0 0;padding-left:18px}
+li{margin-bottom:4px;color:#c9d3e1}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.skills{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:14.5px}
+.skills b{font-weight:600}
+.skills span{color:#c9d3e1}
+@media(max-width:640px){.cols{grid-template-columns:1fr}.skills{grid-template-columns:1fr;gap:0}.skills span{margin-bottom:8px}}
+.contacts a{overflow-wrap:anywhere}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;color:#101418;font-size:11pt}
+  .bar{display:none}
+  .page{border:0;border-radius:0;padding:0;margin:0;max-width:none;background:#fff}
+  a{color:#1f5fd6}
+  .title{color:#1f5fd6}
+  li,.summary,.skills span{color:#101418}
+  .contacts,.org,.when,h2{color:#4a5562}
+  h2{border-color:#d6dae0}
+  .item,.skills,ul{break-inside:avoid}h2,h3{break-after:avoid}h2{margin:18px 0 8px}.cols{gap:0 24px}.page>h2:nth-of-type(2){break-before:page;margin-top:0}.contacts{font-size:11px}.summary{margin-top:12px}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="back" href="/pt-br">← Voltar ao portfólio</a>
+  <a lang="en" hreflang="en" href="/cv.html">English</a>
+  <button type="button" id="print">Salvar em PDF</button>
+</div>
+<main class="page">
+  <h1>Romulo Azzi</h1>
+  <div class="title">Especialista em Dados e BI · SQL · Python · PySpark · Power BI · DAX</div>
+  <div class="contacts"><span>São Paulo, Brasil</span><a href="mailto:azziromulo95@gmail.com">azziromulo95@gmail.com</a><a href="https://www.linkedin.com/in/romulo-azzi/">linkedin.com/in/romulo-azzi</a><a href="https://github.com/azziromulo">github.com/azziromulo</a><a href="https://romulo-azzi-portfolio.vercel.app/pt-br">romulo-azzi-portfolio.vercel.app/pt-br</a></div>
+  <p class="summary">Sou especialista em Dados e BI, com experiência em vendas e marketing. Desenvolvo modelos no Power BI e automatizo relatórios para equipes comerciais. Uso Python e estatística para investigar o crescimento das vendas, o impacto dos atrasos nas entregas e os fatores que influenciam a retenção de clientes.</p>
+
+  <h2>Experiência profissional</h2>
+  <div class="item">
+    <div class="item-head"><h3>Especialista em Dados e Vendas · <span class="org">MSC Cruises</span></h3><span class="when">set. de 2025 – atual</span></div>
+    <ul>
+      <li>Desenvolvo painéis no Power BI e relatórios de vendas e comissões no Excel.</li>
+      <li>Automatizei os relatórios de uma equipe de 21 consultores de vendas.</li>
+      <li>Acompanho indicadores comerciais e calculo a pontuação das campanhas de incentivo.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><h3>Otis Elevator</h3><span class="when">2022 – 2025</span></div>
+    <div class="item-head"><span class="org">Especialista em Marketing Digital e Dados</span><span class="when">2024 – 2025</span></div>
+    <div class="item-head"><span class="org">Analista Sênior de Marketing Digital e Dados</span><span class="when">2022 – 2024</span></div>
+    <ul><li>Criei painéis e relatórios para comparar o desempenho dos canais digitais e orientar as decisões de marketing.</li></ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><h3>Analista de Dados e Marketing · <span class="org">Schneider Electric</span></h3><span class="when">2020 – 2022</span></div>
+    <ul><li>Analisei dados de marketing e preparei relatórios para a equipe acompanhar os resultados.</li></ul>
+  </div>
+
+  <h2>Projetos selecionados</h2>
+  <div class="cols">
+    <div class="item"><h3>Olist Analytics</h3><ul><li>Análise do crescimento das vendas e do impacto dos atrasos nas avaliações de 100 mil pedidos. Python e Power BI com 84 medidas DAX.</li></ul></div>
+    <div class="item"><h3>Plataforma de dados para e-commerce</h3><ul><li>Processamento de 1,55 milhão de registros, 17 verificações de qualidade, previsão de demanda e estimativa de risco de atraso nas entregas.</li></ul></div>
+    <div class="item"><h3>Turnover X-Ray</h3><ul><li>Modelo de risco de desligamento (AUC de 0,80), análise de sobrevivência e painel no Power BI com 146 medidas DAX.</li></ul></div>
+    <div class="item"><h3>Pregão de vendas</h3><ul><li>Painel de vendas com a receita dos últimos sete dias por região, tendências e comparação entre o realizado e o orçamento.</li></ul></div>
+    <div class="item"><h3>Champions Analytics · Pit Wall F1 · Brasileirão Analytics</h3><ul><li>Painéis esportivos com simuladores de partidas e corridas, modelos em estrela e medidas inspiradas em DAX.</li></ul></div>
+  </div>
+
+  <h2>Competências técnicas</h2>
+  <div class="skills">
+    <b>BI</b><span>Power BI (DAX, Power Query M, PBIP/TMDL/PBIR, inteligência temporal), SAP BI / WebI</span>
+    <b>Programação</b><span>SQL, PySpark, Python (pandas, SciPy, statsmodels, scikit-learn, openpyxl), VBA, JavaScript</span>
+    <b>Estatística</b><span>Testes de hipóteses, regressão, análise de sobrevivência, previsão e agrupamento</span>
+    <b>Automação</b><span>Excel, Power Automate, rotinas de envio programado de relatórios</span>
+    <b>Visualização</b><span>Power BI, ECharts, Chart.js, design de painéis</span>
+  </div>
+
+  <h2>Formação acadêmica</h2>
+  <ul>
+    <li>MBA em Gestão de Pessoas e Liderança · PUC (2026–2027, em andamento)</li>
+    <li>Pós-graduação em Marketing e Gestão · ESPM</li>
+    <li>Engenharia de Produção · USCS</li>
+    <li>Comunicação Social, Publicidade e Propaganda · Metodista</li>
+  </ul>
+
+  <h2>Idiomas</h2>
+  <ul><li>Português (nativo) · Inglês (C2, fluente) · Espanhol (avançado)</li></ul>
+</main>
+<script>
+{ document.getElementById('print').addEventListener('click', () => { try { window.print(); } catch (e) {} }); }
+</script>
+</body>
+</html>
